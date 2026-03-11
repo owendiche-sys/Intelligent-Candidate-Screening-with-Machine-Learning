@@ -40,9 +40,9 @@ The system processes resume files, extracts text, identifies relevant skills, co
 
 - Assign recommendation labels such as:
 
- - **Strong Fit**
- - **Moderate Fit**
- - **Low Fit**
+   - **Strong Fit**
+   - **Moderate Fit**
+   - **Low Fit**
 
 - Export ranked results as \*\*CSV\*\*
 
@@ -55,36 +55,21 @@ The system processes resume files, extracts text, identifies relevant skills, co
 The main objective of this project is to build an interpretable candidate screening pipeline that can:
 
 
-
-\- reduce manual resume review time
-
-\- improve screening consistency
-
-\- highlight matched and missing skills
-
-\- support shortlist decision-making with explainable scoring
+ - reduce manual resume review time
+ - improve screening consistency
+ - highlight matched and missing skills
+ - support shortlist decision-making with explainable scoring
 
 
+## Tech Stack
+ - **Python**
+ - **Streamlit**
+ - **Pandas**
+ - **NLTK**
+ - **Scikit-learn**
+ - **PyMuPDF**
 
-\## Tech Stack
-
-
-
-\- \*\*Python\*\*
-
-\- \*\*Streamlit\*\*
-
-\- \*\*Pandas\*\*
-
-\- \*\*NLTK\*\*
-
-\- \*\*Scikit-learn\*\*
-
-\- \*\*PyMuPDF\*\*
-
-
-
-\## Machine Learning Approach
+## Machine Learning Approach
 
 
 
@@ -92,47 +77,29 @@ This project uses a lightweight and explainable machine learning workflow rather
 
 
 
-\### Core methods used
+## Core methods used
 
+ - **TF-IDF Vectorization**  
+Converts the job description and resumes into numerical text representations
 
+ - **Cosine Similarity**  
+Measures how closely each resume aligns with the job description
 
-\- \*\*TF-IDF Vectorization\*\*  
+ - **Rule-based Skill Matching** 
+Identifies which required and preferred skills are present in each candidate’s resume
 
-&nbsp; Converts the job description and resumes into numerical text representations
+ - **Weighted Scoring**  
+Combines similarity and skill matching into a final score
 
-
-
-\- \*\*Cosine Similarity\*\*  
-
-&nbsp; Measures how closely each resume aligns with the job description
-
-
-
-\- \*\*Rule-based Skill Matching\*\*  
-
-&nbsp; Identifies which required and preferred skills are present in each candidate’s resume
-
-
-
-\- \*\*Weighted Scoring\*\*  
-
-&nbsp; Combines similarity and skill matching into a final score
-
-
-
-\### Scoring logic
+### Scoring logic
 
 
 
 The final match score is calculated using:
 
-
-
-\- \*\*55%\*\* job-description similarity
-
-\- \*\*30%\*\* required skills match
-
-\- \*\*15%\*\* preferred skills match
+ - 55% job-description similarity
+ - 30% required skills match
+ - 15%preferred skills match
 
 
 
@@ -140,14 +107,11 @@ This keeps the system transparent and easy to explain.
 
 
 
-\## Repository Structure
+## Repository Structure
 
 
 
 ```bash
-
-.
-
 ├── app.py
 
 ├── Intelligent\_Candidate\_Screening\_with\_Machine\_Learning.ipynb
@@ -155,21 +119,14 @@ This keeps the system transparent and easy to explain.
 ├── requirements.txt
 
 ├── README.md
-
 ```
-
-
-
-\## Installation
-
-
+## Installation
 
 Clone the repository and install the required dependencies.
 
 
 
 ```bash
-
 git clone <your-repo-url>
 
 cd intelligent-candidate-screening
@@ -180,25 +137,17 @@ pip install -r requirements.txt
 
 
 
-\## Requirements
+## Requirements
 
 ```text
-
 streamlit
-
 pymupdf
-
 nltk
-
 scikit-learn
-
 pandas
-
 ```
 
-
-
-\## Running the Streamlit App
+## Running the Streamlit App
 
 
 
@@ -207,9 +156,7 @@ Start the app locally with:
 
 
 ```text
-
 streamlit run app.py
-
 ```
 
 
@@ -221,152 +168,87 @@ streamlit run app.py
 Open the notebook in Jupyter Notebook, JupyterLab, or Google Colab:
 
 ```bash
-
-Intelligent\_Candidate\_Screening\_with\_Machine\_Learning.ipynb
-
+Intelligent_Candidate_Screening_with_Machine_Learning.ipynb
 ```
 
 
 
-\#3 How It Works
+# How It Works
 
-1\. Input
-
-
+## Input
 
 The user provides:
 
-&nbsp;- a job description
-
-&nbsp;- multiple resumes in PDF or TXT format
-
-&nbsp;- required and preferred skills
+ - a job description
+ - multiple resumes in PDF or TXT format
+ - required and preferred skills
 
 
-
-2\. Resume Processing
-
-
+## Resume Processing
 
 The system:
-
-&nbsp;- extracts text from each resume
-
-&nbsp;- cleans and normalizes the content
-
-&nbsp;- identifies skills and keywords
+ - extracts text from each resume
+ - cleans and normalizes the content
+ - identifies skills and keywords
 
 
-
-3\. Similarity Analysis
-
-
+## Similarity Analysis
 
 Each resume is compared against the job description using TF-IDF vectorization and cosine similarity.
 
-
-
-4\. Skill Matching
-
-
+## Skill Matching
 
 The system checks whether each candidate matches:
 
-&nbsp;- required skills
+ - required skills
+ - preferred skills
 
-&nbsp;- preferred skills
-
-
-
-5\. Candidate Ranking
-
-
+## Candidate Ranking
 
 A final weighted score is generated and candidates are ranked from best fit to lowest fit.
 
-
-
-\## Example Outputs
+## Example Outputs
 
 
 
 For each candidate, the system provides:
+ - candidate name
+ - file name
+ - similarity score
+ - matched required skills
+ - missing required skills
+ - matched preferred skills
+ - final match score
+ - recommendation label
 
-&nbsp;- candidate name
-
-&nbsp;- file name
-
-&nbsp;- similarity score
-
-&nbsp;- matched required skills
-
-&nbsp;- missing required skills
-
-&nbsp;- matched preferred skills
-
-&nbsp;- final match score
-
-&nbsp;- recommendation label
-
-
-
-\## Use Cases
+## Use Cases
 
 
 
 This project can be adapted for:
-
-&nbsp;- recruitment analytics
-
-&nbsp;- automated resume screening
-
-&nbsp;- shortlist support tools
-
-&nbsp;- HR decision-support systems
-
-&nbsp;- NLP-based candidate matching demos
+ - recruitment analytics
+ - automated resume screening
+ - shortlist support tools
+ - HR decision-support systems
+ - NLP-based candidate matching demos
 
 
 
-\## Example Project Statement
+## Example Project Statement
 
 
 
 Developed a lightweight machine learning pipeline that analyzes resumes against a job description, ranks candidates by fit, and highlights matched and missing skills to support faster and more explainable shortlisting decisions.
 
 
-
-\## Future Improvements
-
-Possible next steps include:
-
-&nbsp;- extracting years of experience
-
-&nbsp;- detecting education level and certifications
-
-&nbsp;- adding section-aware resume parsing
-
-&nbsp;- expanding the skills database by domain
-
-&nbsp;- adding visual dashboards for recruiter insights
-
-&nbsp;- supporting DOCX resumes
-
-&nbsp;- integrating semantic embeddings for stronger matching
-
-&nbsp;- building a recruiter feedback loop for supervised learning
-
-
-
-\## Why This Project Matters
+## Why This Project Matters
 
 
 
 Manual resume screening can be slow, subjective, and inconsistent. This project demonstrates how machine learning and NLP can be used to create a more structured and explainable screening workflow while remaining lightweight and practical.
 
 
-
-\## Author
+## Author
 
 Owen Nda Diche
 
