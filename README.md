@@ -1,4 +1,4 @@
-\# Intelligent Candidate Screening with Machine Learning
+# Intelligent Candidate Screening with Machine Learning
 
 
 
@@ -6,7 +6,7 @@ A machine learning and NLP project that screens and ranks candidate resumes agai
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -18,39 +18,37 @@ The system processes resume files, extracts text, identifies relevant skills, co
 
 
 
-\## Features
+## Features
 
 
 
-\- Upload and process multiple resumes in \*\*PDF\*\* or \*\*TXT\*\* format
+- Upload and process multiple resumes in **PDF** or **TXT** format
 
-\- Paste a target \*\*job description\*\*
+- Paste a target **job description**
 
-\- Extract text from resumes automatically
+- Extract text from resumes automatically
 
-\- Clean and preprocess resume content
+- Clean and preprocess resume content
 
-\- Detect candidate skills from a predefined skills database
+- Detect candidate skills from a predefined skills database
 
-\- Compute \*\*TF-IDF + cosine similarity\*\* between resumes and the job description
+- Compute **TF-IDF + cosine similarity** between resumes and the job description
 
-\- Match \*\*required\*\* and \*\*preferred\*\* skills
+- Match **required** and **preferred** skills
 
-\- Generate a \*\*final candidate match score\*\*
+- Generate a **final candidate match score**
 
-\- Assign recommendation labels such as:
+- Assign recommendation labels such as:
 
-&nbsp; - \*\*Strong Fit\*\*
+ - **Strong Fit**
+ - **Moderate Fit**
+ - **Low Fit**
 
-&nbsp; - \*\*Moderate Fit\*\*
-
-&nbsp; - \*\*Low Fit\*\*
-
-\- Export ranked results as \*\*CSV\*\*
+- Export ranked results as \*\*CSV\*\*
 
 
 
-\## Project Objectives
+## Project Objectives
 
 
 
